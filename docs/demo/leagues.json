@@ -1,0 +1,358 @@
+{
+ "generated_at": "2026-12-19 01:14 PM ET",
+ "leagues": [
+  {
+   "buy_in": "$20",
+   "id": "demo",
+   "name": "Demo League (made-up teams)",
+   "players": [
+    {
+     "name": "Big Mike",
+     "slots": {
+      "ACC": [
+       [
+        "105",
+        null,
+        "2027-01-15"
+       ],
+       [
+        "102",
+        "2027-01-15",
+        null
+       ]
+      ],
+      "At-Large 1": [
+       [
+        "151",
+        null,
+        null
+       ]
+      ],
+      "At-Large 2": [
+       [
+        "131",
+        null,
+        null
+       ]
+      ],
+      "Big 10": [
+       [
+        "116",
+        null,
+        null
+       ]
+      ],
+      "Big 12": [
+       [
+        "118",
+        null,
+        null
+       ]
+      ],
+      "Big East": [
+       [
+        "125",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 1": [
+       [
+        "156",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 2": [
+       [
+        "150",
+        null,
+        null
+       ]
+      ],
+      "SEC": [
+       [
+        "135",
+        null,
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "name": "Coach D",
+     "slots": {
+      "ACC": [
+       [
+        "108",
+        null,
+        null
+       ]
+      ],
+      "At-Large 1": [
+       [
+        "149",
+        null,
+        null
+       ]
+      ],
+      "At-Large 2": [
+       [
+        "124",
+        null,
+        null
+       ]
+      ],
+      "Big 10": [
+       [
+        "115",
+        null,
+        null
+       ]
+      ],
+      "Big 12": [
+       [
+        "120",
+        null,
+        null
+       ]
+      ],
+      "Big East": [
+       [
+        "127",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 1": [
+       [
+        "141",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 2": [
+       [
+        "162",
+        null,
+        null
+       ]
+      ],
+      "SEC": [
+       [
+        "137",
+        null,
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "name": "Slim",
+     "slots": {
+      "ACC": [
+       [
+        "101",
+        null,
+        null
+       ]
+      ],
+      "At-Large 1": [
+       [
+        "129",
+        null,
+        null
+       ]
+      ],
+      "At-Large 2": [
+       [
+        "145",
+        null,
+        null
+       ]
+      ],
+      "Big 10": [
+       [
+        "113",
+        null,
+        null
+       ]
+      ],
+      "Big 12": [
+       [
+        "121",
+        null,
+        null
+       ]
+      ],
+      "Big East": [
+       [
+        "132",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 1": [
+       [
+        "155",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 2": [
+       [
+        "147",
+        null,
+        null
+       ]
+      ],
+      "SEC": [
+       [
+        "133",
+        null,
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "name": "Prof",
+     "slots": {
+      "ACC": [
+       [
+        "106",
+        null,
+        null
+       ]
+      ],
+      "At-Large 1": [
+       [
+        "103",
+        null,
+        null
+       ]
+      ],
+      "At-Large 2": [
+       [
+        "130",
+        null,
+        null
+       ]
+      ],
+      "Big 10": [
+       [
+        "111",
+        null,
+        null
+       ]
+      ],
+      "Big 12": [
+       [
+        "123",
+        null,
+        null
+       ]
+      ],
+      "Big East": [
+       [
+        "126",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 1": [
+       [
+        "148",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 2": [
+       [
+        "159",
+        null,
+        null
+       ]
+      ],
+      "SEC": [
+       [
+        "139",
+        null,
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "name": "Dubs",
+     "slots": {
+      "ACC": [
+       [
+        "104",
+        null,
+        null
+       ]
+      ],
+      "At-Large 1": [
+       [
+        "122",
+        null,
+        null
+       ]
+      ],
+      "At-Large 2": [
+       [
+        "119",
+        null,
+        null
+       ]
+      ],
+      "Big 10": [
+       [
+        "110",
+        null,
+        null
+       ]
+      ],
+      "Big 12": [
+       [
+        "117",
+        null,
+        null
+       ]
+      ],
+      "Big East": [
+       [
+        "128",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 1": [
+       [
+        "161",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 2": [
+       [
+        "152",
+        null,
+        null
+       ]
+      ],
+      "SEC": [
+       [
+        "134",
+        null,
+        null
+       ]
+      ]
+     }
+    }
+   ],
+   "type": "continuous"
+  }
+ ]
+}
