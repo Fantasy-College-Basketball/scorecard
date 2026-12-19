@@ -1,0 +1,119 @@
+{
+  "season": {
+    "label": "2026-27",
+    "season_start": "2026-11-02",
+    "season_end": "2027-04-15",
+    "conf_tourney_start": "2027-03-02",
+    "conf_tourney_end": "2027-03-15",
+    "standings_final_date": "2027-03-08",
+    "selection_sunday": "2027-03-14"
+  },
+  "leagues": [
+    {
+      "id": "main",
+      "name": "Fantasy College Basketball",
+      "type": "continuous",
+      "buy_in": "$20",
+      "players": [
+        {
+          "name": "Austin",
+          "picks": {
+            "ACC": "Louisville",
+            "Big 10": "Illinois",
+            "Big 12": "BYU",
+            "Big East": "Marquette",
+            "SEC": "Missouri",
+            "Mid-Major 1": "Wichita State",
+            "Mid-Major 2": "UNC Wilmington",
+            "At-Large 1": "UCLA",
+            "At-Large 2": "LSU"
+          }
+        },
+        {
+          "name": "Brandon",
+          "picks": {
+            "ACC": "Miami",
+            "Big 10": "Indiana",
+            "Big 12": "Cincinnati",
+            "Big East": "St. John's",
+            "SEC": "Texas A&M",
+            "Mid-Major 1": "High Point",
+            "Mid-Major 2": "Montana State",
+            "At-Large 1": "Vermont",
+            "At-Large 2": "Penn"
+          }
+        },
+        {
+          "name": "Derek",
+          "picks": {
+            "ACC": "Clemson",
+            "Big 10": "USC",
+            "Big 12": "Texas Tech",
+            "Big East": "UConn",
+            "SEC": "Kentucky",
+            "Mid-Major 1": "Gonzaga",
+            "Mid-Major 2": "McNeese",
+            "At-Large 1": "Utah State",
+            "At-Large 2": "New Mexico"
+          }
+        },
+        {
+          "name": "Zach",
+          "picks": {
+            "ACC": "NC State",
+            "Big 10": "Purdue",
+            "Big 12": "Arizona",
+            "Big East": "Villanova",
+            "SEC": "Alabama",
+            "Mid-Major 1": "Tennessee State",
+            "Mid-Major 2": "Bethune-Cookman",
+            "At-Large 1": "Houston",
+            "At-Large 2": "Auburn"
+          }
+        },
+        {
+          "name": "Jared",
+          "picks": {
+            "ACC": "North Carolina",
+            "Big 10": "Nebraska",
+            "Big 12": "Iowa State",
+            "Big East": "Creighton",
+            "SEC": "Florida",
+            "Mid-Major 1": "Saint Mary's",
+            "Mid-Major 2": "UC Irvine",
+            "At-Large 1": "Texas",
+            "At-Large 2": "Liberty"
+          }
+        },
+        {
+          "name": "Weston",
+          "picks": {
+            "ACC": "Duke",
+            "Big 10": "Michigan",
+            "Big 12": "Kansas",
+            "Big East": "Providence",
+            "SEC": "Vanderbilt",
+            "Mid-Major 1": "Grand Canyon",
+            "Mid-Major 2": "VCU",
+            "At-Large 1": "Miami OH",
+            "At-Large 2": "Murray State"
+          }
+        },
+        {
+          "name": "Michael",
+          "picks": {
+            "ACC": "Virginia",
+            "Big 10": "Michigan State",
+            "Big 12": "TCU",
+            "Big East": "Xavier",
+            "SEC": "Arkansas",
+            "Mid-Major 1": "Saint Louis",
+            "Mid-Major 2": "Santa Clara",
+            "At-Large 1": "Tennessee",
+            "At-Large 2": "Howard"
+          }
+        }
+      ]
+    }
+  ]
+}
