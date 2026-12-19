@@ -1,0 +1,2557 @@
+{
+ "103": {
+  "abbr": "BC",
+  "conference": "Atlantic Coast Conference",
+  "location": "Boston College",
+  "name": "Boston College Eagles",
+  "short": "Boston College"
+ },
+ "104": {
+  "abbr": "BU",
+  "conference": "Patriot League",
+  "location": "Boston University",
+  "name": "Boston University Terriers",
+  "short": "Boston U"
+ },
+ "107": {
+  "abbr": "HC",
+  "conference": "Patriot League",
+  "location": "Holy Cross",
+  "name": "Holy Cross Crusaders",
+  "short": "Holy Cross"
+ },
+ "108": {
+  "abbr": "HARV",
+  "conference": "Ivy League",
+  "location": "Harvard",
+  "name": "Harvard Crimson",
+  "short": "Harvard"
+ },
+ "111": {
+  "abbr": "NE",
+  "conference": "Coastal Athletic Association",
+  "location": "Northeastern",
+  "name": "Northeastern Huskies",
+  "short": "Northeastern"
+ },
+ "112358": {
+  "abbr": "LIU",
+  "conference": "Northeast Conference",
+  "location": "Long Island University",
+  "name": "Long Island University Sharks",
+  "short": "Long Island"
+ },
+ "113": {
+  "abbr": "MASS",
+  "conference": "Mid-American Conference",
+  "location": "Massachusetts",
+  "name": "Massachusetts Minutemen",
+  "short": "UMass"
+ },
+ "116": {
+  "abbr": "MSM",
+  "conference": "Metro Conference",
+  "location": "Mount St. Mary's",
+  "name": "Mount St. Mary's Mountaineers",
+  "short": "Mount St Marys"
+ },
+ "119": {
+  "abbr": "TOW",
+  "conference": "Coastal Athletic Association",
+  "location": "Towson",
+  "name": "Towson Tigers",
+  "short": "Towson"
+ },
+ "12": {
+  "abbr": "ARIZ",
+  "conference": "Big 12 Conference",
+  "location": "Arizona",
+  "name": "Arizona Wildcats",
+  "short": "Arizona"
+ },
+ "120": {
+  "abbr": "MD",
+  "conference": "Big Ten Conference",
+  "location": "Maryland",
+  "name": "Maryland Terrapins",
+  "short": "Maryland"
+ },
+ "127": {
+  "abbr": "MSU",
+  "conference": "Big Ten Conference",
+  "location": "Michigan State",
+  "name": "Michigan State Spartans",
+  "short": "Michigan St"
+ },
+ "13": {
+  "abbr": "CP",
+  "conference": "Big West Conference",
+  "location": "Cal Poly",
+  "name": "Cal Poly Mustangs",
+  "short": "Cal Poly"
+ },
+ "130": {
+  "abbr": "MICH",
+  "conference": "Big Ten Conference",
+  "location": "Michigan",
+  "name": "Michigan Wolverines",
+  "short": "Michigan"
+ },
+ "135": {
+  "abbr": "MINN",
+  "conference": "Big Ten Conference",
+  "location": "Minnesota",
+  "name": "Minnesota Golden Gophers",
+  "short": "Minnesota"
+ },
+ "139": {
+  "abbr": "SLU",
+  "conference": "Atlantic 10 Conference",
+  "location": "Saint Louis",
+  "name": "Saint Louis Billikens",
+  "short": "Saint Louis"
+ },
+ "140": {
+  "abbr": "KC",
+  "conference": "Summit League",
+  "location": "Kansas City",
+  "name": "Kansas City Roos",
+  "short": "Kansas City"
+ },
+ "142": {
+  "abbr": "MIZ",
+  "conference": "Southeastern Conference",
+  "location": "Missouri",
+  "name": "Missouri Tigers",
+  "short": "Missouri"
+ },
+ "145": {
+  "abbr": "MISS",
+  "conference": "Southeastern Conference",
+  "location": "Ole Miss",
+  "name": "Ole Miss Rebels",
+  "short": "Ole Miss"
+ },
+ "147": {
+  "abbr": "MTST",
+  "conference": "Big Sky Conference",
+  "location": "Montana State",
+  "name": "Montana State Bobcats",
+  "short": "Montana St"
+ },
+ "149": {
+  "abbr": "MONT",
+  "conference": "Big Sky Conference",
+  "location": "Montana",
+  "name": "Montana Grizzlies",
+  "short": "Montana"
+ },
+ "150": {
+  "abbr": "DUKE",
+  "conference": "Atlantic Coast Conference",
+  "location": "Duke",
+  "name": "Duke Blue Devils",
+  "short": "Duke"
+ },
+ "151": {
+  "abbr": "ECU",
+  "conference": "American Conference",
+  "location": "East Carolina",
+  "name": "East Carolina Pirates",
+  "short": "East Carolina"
+ },
+ "152": {
+  "abbr": "NCSU",
+  "conference": "Atlantic Coast Conference",
+  "location": "NC State",
+  "name": "NC State Wolfpack",
+  "short": "NC State"
+ },
+ "153": {
+  "abbr": "UNC",
+  "conference": "Atlantic Coast Conference",
+  "location": "North Carolina",
+  "name": "North Carolina Tar Heels",
+  "short": "North Carolina"
+ },
+ "154": {
+  "abbr": "WAKE",
+  "conference": "Atlantic Coast Conference",
+  "location": "Wake Forest",
+  "name": "Wake Forest Demon Deacons",
+  "short": "Wake Forest"
+ },
+ "155": {
+  "abbr": "UND",
+  "conference": "Summit League",
+  "location": "North Dakota",
+  "name": "North Dakota Fighting Hawks",
+  "short": "North Dakota"
+ },
+ "156": {
+  "abbr": "CREI",
+  "conference": "Big East Conference",
+  "location": "Creighton",
+  "name": "Creighton Bluejays",
+  "short": "Creighton"
+ },
+ "158": {
+  "abbr": "NEB",
+  "conference": "Big Ten Conference",
+  "location": "Nebraska",
+  "name": "Nebraska Cornhuskers",
+  "short": "Nebraska"
+ },
+ "159": {
+  "abbr": "DART",
+  "conference": "Ivy League",
+  "location": "Dartmouth",
+  "name": "Dartmouth Big Green",
+  "short": "Dartmouth"
+ },
+ "16": {
+  "abbr": "SAC",
+  "conference": "Big West Conference",
+  "location": "Sacramento State",
+  "name": "Sacramento State Hornets",
+  "short": "Sacramento St"
+ },
+ "160": {
+  "abbr": "UNH",
+  "conference": "America East Conference",
+  "location": "New Hampshire",
+  "name": "New Hampshire Wildcats",
+  "short": "New Hampshire"
+ },
+ "161": {
+  "abbr": "FDU",
+  "conference": "Northeast Conference",
+  "location": "Fairleigh Dickinson",
+  "name": "Fairleigh Dickinson Knights",
+  "short": "FDU"
+ },
+ "163": {
+  "abbr": "PRIN",
+  "conference": "Ivy League",
+  "location": "Princeton",
+  "name": "Princeton Tigers",
+  "short": "Princeton"
+ },
+ "164": {
+  "abbr": "RUTG",
+  "conference": "Big Ten Conference",
+  "location": "Rutgers",
+  "name": "Rutgers Scarlet Knights",
+  "short": "Rutgers"
+ },
+ "166": {
+  "abbr": "NMSU",
+  "conference": "Conference USA",
+  "location": "New Mexico State",
+  "name": "New Mexico State Aggies",
+  "short": "New Mexico St"
+ },
+ "167": {
+  "abbr": "UNM",
+  "conference": "Mountain West Conference",
+  "location": "New Mexico",
+  "name": "New Mexico Lobos",
+  "short": "New Mexico"
+ },
+ "171": {
+  "abbr": "COLU",
+  "conference": "Ivy League",
+  "location": "Columbia",
+  "name": "Columbia Lions",
+  "short": "Columbia"
+ },
+ "172": {
+  "abbr": "COR",
+  "conference": "Ivy League",
+  "location": "Cornell",
+  "name": "Cornell Big Red",
+  "short": "Cornell"
+ },
+ "179": {
+  "abbr": "SBU",
+  "conference": "Atlantic 10 Conference",
+  "location": "St. Bonaventure",
+  "name": "St. Bonaventure Bonnies",
+  "short": "St Bonaventure"
+ },
+ "183": {
+  "abbr": "SYR",
+  "conference": "Atlantic Coast Conference",
+  "location": "Syracuse",
+  "name": "Syracuse Orange",
+  "short": "Syracuse"
+ },
+ "189": {
+  "abbr": "BGSU",
+  "conference": "Mid-American Conference",
+  "location": "Bowling Green",
+  "name": "Bowling Green Falcons",
+  "short": "Bowling Green"
+ },
+ "193": {
+  "abbr": "M-OH",
+  "conference": "Mid-American Conference",
+  "location": "Miami (OH)",
+  "name": "Miami (OH) RedHawks",
+  "short": "Miami OH"
+ },
+ "194": {
+  "abbr": "OSU",
+  "conference": "Big Ten Conference",
+  "location": "Ohio State",
+  "name": "Ohio State Buckeyes",
+  "short": "Ohio State"
+ },
+ "195": {
+  "abbr": "OHIO",
+  "conference": "Mid-American Conference",
+  "location": "Ohio",
+  "name": "Ohio Bobcats",
+  "short": "Ohio"
+ },
+ "197": {
+  "abbr": "OKST",
+  "conference": "Big 12 Conference",
+  "location": "Oklahoma State",
+  "name": "Oklahoma State Cowboys",
+  "short": "Oklahoma St"
+ },
+ "198": {
+  "abbr": "ORU",
+  "conference": "Summit League",
+  "location": "Oral Roberts",
+  "name": "Oral Roberts Golden Eagles",
+  "short": "Oral Roberts"
+ },
+ "2": {
+  "abbr": "AUB",
+  "conference": "Southeastern Conference",
+  "location": "Auburn",
+  "name": "Auburn Tigers",
+  "short": "Auburn"
+ },
+ "2000": {
+  "abbr": "ACU",
+  "conference": "United Athletic Conference",
+  "location": "Abilene Christian",
+  "name": "Abilene Christian Wildcats",
+  "short": "Abilene Chrstn"
+ },
+ "2005": {
+  "abbr": "AF",
+  "conference": "Mountain West Conference",
+  "location": "Air Force",
+  "name": "Air Force Falcons",
+  "short": "Air Force"
+ },
+ "2006": {
+  "abbr": "AKR",
+  "conference": "Mid-American Conference",
+  "location": "Akron",
+  "name": "Akron Zips",
+  "short": "Akron"
+ },
+ "201": {
+  "abbr": "OU",
+  "conference": "Southeastern Conference",
+  "location": "Oklahoma",
+  "name": "Oklahoma Sooners",
+  "short": "Oklahoma"
+ },
+ "2010": {
+  "abbr": "AAMU",
+  "conference": "Southwestern Athletic Conference",
+  "location": "Alabama A&M",
+  "name": "Alabama A&M Bulldogs",
+  "short": "Alabama A&M"
+ },
+ "2011": {
+  "abbr": "ALST",
+  "conference": "Southwestern Athletic Conference",
+  "location": "Alabama State",
+  "name": "Alabama State Hornets",
+  "short": "Alabama St"
+ },
+ "2016": {
+  "abbr": "ALCN",
+  "conference": "Southwestern Athletic Conference",
+  "location": "Alcorn State",
+  "name": "Alcorn State Braves",
+  "short": "Alcorn St"
+ },
+ "202": {
+  "abbr": "TLSA",
+  "conference": "American Conference",
+  "location": "Tulsa",
+  "name": "Tulsa Golden Hurricane",
+  "short": "Tulsa"
+ },
+ "2026": {
+  "abbr": "APP",
+  "conference": "Sun Belt Conference",
+  "location": "App State",
+  "name": "App State Mountaineers",
+  "short": "App State"
+ },
+ "2029": {
+  "abbr": "UAPB",
+  "conference": "Southwestern Athletic Conference",
+  "location": "Arkansas-Pine Bluff",
+  "name": "Arkansas-Pine Bluff Golden Lions",
+  "short": "AR-Pine Bluff"
+ },
+ "2031": {
+  "abbr": "LR",
+  "conference": "United Athletic Conference",
+  "location": "Little Rock",
+  "name": "Little Rock Trojans",
+  "short": "Little Rock"
+ },
+ "2032": {
+  "abbr": "ARST",
+  "conference": "Sun Belt Conference",
+  "location": "Arkansas State",
+  "name": "Arkansas State Red Wolves",
+  "short": "Arkansas St"
+ },
+ "204": {
+  "abbr": "ORST",
+  "conference": "Pac-12 Conference",
+  "location": "Oregon State",
+  "name": "Oregon State Beavers",
+  "short": "Oregon St"
+ },
+ "2046": {
+  "abbr": "APSU",
+  "conference": "United Athletic Conference",
+  "location": "Austin Peay",
+  "name": "Austin Peay Governors",
+  "short": "Austin Peay"
+ },
+ "2050": {
+  "abbr": "BALL",
+  "conference": "Mid-American Conference",
+  "location": "Ball State",
+  "name": "Ball State Cardinals",
+  "short": "Ball State"
+ },
+ "2057": {
+  "abbr": "BEL",
+  "conference": "Missouri Valley Conference",
+  "location": "Belmont",
+  "name": "Belmont Bruins",
+  "short": "Belmont"
+ },
+ "2065": {
+  "abbr": "BCU",
+  "conference": "Southwestern Athletic Conference",
+  "location": "Bethune-Cookman",
+  "name": "Bethune-Cookman Wildcats",
+  "short": "Bethune"
+ },
+ "2066": {
+  "abbr": "BING",
+  "conference": "America East Conference",
+  "location": "Binghamton",
+  "name": "Binghamton Bearcats",
+  "short": "Binghamton"
+ },
+ "2083": {
+  "abbr": "BUCK",
+  "conference": "Patriot League",
+  "location": "Bucknell",
+  "name": "Bucknell Bison",
+  "short": "Bucknell"
+ },
+ "2084": {
+  "abbr": "BUF",
+  "conference": "Mid-American Conference",
+  "location": "Buffalo",
+  "name": "Buffalo Bulls",
+  "short": "Buffalo"
+ },
+ "2086": {
+  "abbr": "BTLR",
+  "conference": "Big East Conference",
+  "location": "Butler",
+  "name": "Butler Bulldogs",
+  "short": "Butler"
+ },
+ "2097": {
+  "abbr": "CAM",
+  "conference": "Coastal Athletic Association",
+  "location": "Campbell",
+  "name": "Campbell Fighting Camels",
+  "short": "Campbell"
+ },
+ "2099": {
+  "abbr": "CAN",
+  "conference": "Metro Conference",
+  "location": "Canisius",
+  "name": "Canisius Golden Griffins",
+  "short": "Canisius"
+ },
+ "21": {
+  "abbr": "SDSU",
+  "conference": "Pac-12 Conference",
+  "location": "San Diego State",
+  "name": "San Diego State Aztecs",
+  "short": "San Diego St"
+ },
+ "2110": {
+  "abbr": "CARK",
+  "conference": "United Athletic Conference",
+  "location": "Central Arkansas",
+  "name": "Central Arkansas Bears",
+  "short": "C Arkansas"
+ },
+ "2115": {
+  "abbr": "CCSU",
+  "conference": "Northeast Conference",
+  "location": "Central Connecticut",
+  "name": "Central Connecticut Blue Devils",
+  "short": "C Connecticut"
+ },
+ "2116": {
+  "abbr": "UCF",
+  "conference": "Big 12 Conference",
+  "location": "UCF",
+  "name": "UCF Knights",
+  "short": "UCF"
+ },
+ "2117": {
+  "abbr": "CMU",
+  "conference": "Mid-American Conference",
+  "location": "Central Michigan",
+  "name": "Central Michigan Chippewas",
+  "short": "C Michigan"
+ },
+ "2127": {
+  "abbr": "CHSO",
+  "conference": "Big South Conference",
+  "location": "Charleston Southern",
+  "name": "Charleston Southern Buccaneers",
+  "short": "Charleston So"
+ },
+ "213": {
+  "abbr": "PSU",
+  "conference": "Big Ten Conference",
+  "location": "Penn State",
+  "name": "Penn State Nittany Lions",
+  "short": "Penn State"
+ },
+ "2130": {
+  "abbr": "CHST",
+  "conference": "Northeast Conference",
+  "location": "Chicago State",
+  "name": "Chicago State Cougars",
+  "short": "Chicago St"
+ },
+ "2132": {
+  "abbr": "CIN",
+  "conference": "Big 12 Conference",
+  "location": "Cincinnati",
+  "name": "Cincinnati Bearcats",
+  "short": "Cincinnati"
+ },
+ "2142": {
+  "abbr": "COLG",
+  "conference": "Patriot League",
+  "location": "Colgate",
+  "name": "Colgate Raiders",
+  "short": "Colgate"
+ },
+ "2154": {
+  "abbr": "COPP",
+  "conference": "Mid-Eastern Athletic Conference",
+  "location": "Coppin State",
+  "name": "Coppin State Eagles",
+  "short": "Coppin St"
+ },
+ "2166": {
+  "abbr": "DAV",
+  "conference": "Atlantic 10 Conference",
+  "location": "Davidson",
+  "name": "Davidson Wildcats",
+  "short": "Davidson"
+ },
+ "2168": {
+  "abbr": "DAY",
+  "conference": "Atlantic 10 Conference",
+  "location": "Dayton",
+  "name": "Dayton Flyers",
+  "short": "Dayton"
+ },
+ "2169": {
+  "abbr": "DSU",
+  "conference": "Mid-Eastern Athletic Conference",
+  "location": "Delaware State",
+  "name": "Delaware State Hornets",
+  "short": "Delaware St"
+ },
+ "2172": {
+  "abbr": "DEN",
+  "conference": "West Coast Conference",
+  "location": "Denver",
+  "name": "Denver Pioneers",
+  "short": "Denver"
+ },
+ "2174": {
+  "abbr": "DETM",
+  "conference": "Horizon League",
+  "location": "Detroit Mercy",
+  "name": "Detroit Mercy Titans",
+  "short": "Detroit Mercy"
+ },
+ "218": {
+  "abbr": "TEM",
+  "conference": "American Conference",
+  "location": "Temple",
+  "name": "Temple Owls",
+  "short": "Temple"
+ },
+ "2181": {
+  "abbr": "DRKE",
+  "conference": "Missouri Valley Conference",
+  "location": "Drake",
+  "name": "Drake Bulldogs",
+  "short": "Drake"
+ },
+ "2182": {
+  "abbr": "DREX",
+  "conference": "Coastal Athletic Association",
+  "location": "Drexel",
+  "name": "Drexel Dragons",
+  "short": "Drexel"
+ },
+ "2184": {
+  "abbr": "DUQ",
+  "conference": "Atlantic 10 Conference",
+  "location": "Duquesne",
+  "name": "Duquesne Dukes",
+  "short": "Duquesne"
+ },
+ "219": {
+  "abbr": "PENN",
+  "conference": "Ivy League",
+  "location": "Pennsylvania",
+  "name": "Pennsylvania Quakers",
+  "short": "Penn"
+ },
+ "2193": {
+  "abbr": "ETSU",
+  "conference": "Southern Conference",
+  "location": "East Tennessee State",
+  "name": "East Tennessee State Buccaneers",
+  "short": "ETSU"
+ },
+ "2197": {
+  "abbr": "EIU",
+  "conference": "Ohio Valley Conference",
+  "location": "Eastern Illinois",
+  "name": "Eastern Illinois Panthers",
+  "short": "E Illinois"
+ },
+ "2198": {
+  "abbr": "EKU",
+  "conference": "United Athletic Conference",
+  "location": "Eastern Kentucky",
+  "name": "Eastern Kentucky Colonels",
+  "short": "E Kentucky"
+ },
+ "2199": {
+  "abbr": "EMU",
+  "conference": "Mid-American Conference",
+  "location": "Eastern Michigan",
+  "name": "Eastern Michigan Eagles",
+  "short": "E Michigan"
+ },
+ "221": {
+  "abbr": "PITT",
+  "conference": "Atlantic Coast Conference",
+  "location": "Pittsburgh",
+  "name": "Pittsburgh Panthers",
+  "short": "Pitt"
+ },
+ "2210": {
+  "abbr": "ELON",
+  "conference": "Coastal Athletic Association",
+  "location": "Elon",
+  "name": "Elon Phoenix",
+  "short": "Elon"
+ },
+ "2217": {
+  "abbr": "FAIR",
+  "conference": "Metro Conference",
+  "location": "Fairfield",
+  "name": "Fairfield Stags",
+  "short": "Fairfield"
+ },
+ "222": {
+  "abbr": "VILL",
+  "conference": "Big East Conference",
+  "location": "Villanova",
+  "name": "Villanova Wildcats",
+  "short": "Villanova"
+ },
+ "2226": {
+  "abbr": "FAU",
+  "conference": "American Conference",
+  "location": "Florida Atlantic",
+  "name": "Florida Atlantic Owls",
+  "short": "FAU"
+ },
+ "2229": {
+  "abbr": "FIU",
+  "conference": "Conference USA",
+  "location": "Florida International",
+  "name": "Florida International Panthers",
+  "short": "FIU"
+ },
+ "2230": {
+  "abbr": "FOR",
+  "conference": "Atlantic 10 Conference",
+  "location": "Fordham",
+  "name": "Fordham Rams",
+  "short": "Fordham"
+ },
+ "2239": {
+  "abbr": "CSUF",
+  "conference": "Big West Conference",
+  "location": "Cal State Fullerton",
+  "name": "Cal State Fullerton Titans",
+  "short": "Fullerton"
+ },
+ "2241": {
+  "abbr": "GWEB",
+  "conference": "Big South Conference",
+  "location": "Gardner-Webb",
+  "name": "Gardner-Webb Runnin' Bulldogs",
+  "short": "Gardner-Webb"
+ },
+ "2244": {
+  "abbr": "GMU",
+  "conference": "Atlantic 10 Conference",
+  "location": "George Mason",
+  "name": "George Mason Patriots",
+  "short": "George Mason"
+ },
+ "2247": {
+  "abbr": "GAST",
+  "conference": "Sun Belt Conference",
+  "location": "Georgia State",
+  "name": "Georgia State Panthers",
+  "short": "Georgia St"
+ },
+ "225": {
+  "abbr": "BRWN",
+  "conference": "Ivy League",
+  "location": "Brown",
+  "name": "Brown Bears",
+  "short": "Brown"
+ },
+ "2250": {
+  "abbr": "GONZ",
+  "conference": "Pac-12 Conference",
+  "location": "Gonzaga",
+  "name": "Gonzaga Bulldogs",
+  "short": "Gonzaga"
+ },
+ "2253": {
+  "abbr": "GCU",
+  "conference": "Mountain West Conference",
+  "location": "Grand Canyon",
+  "name": "Grand Canyon Lopes",
+  "short": "Grand Canyon"
+ },
+ "2261": {
+  "abbr": "HAMP",
+  "conference": "Coastal Athletic Association",
+  "location": "Hampton",
+  "name": "Hampton Pirates",
+  "short": "Hampton"
+ },
+ "227": {
+  "abbr": "URI",
+  "conference": "Atlantic 10 Conference",
+  "location": "Rhode Island",
+  "name": "Rhode Island Rams",
+  "short": "Rhode Island"
+ },
+ "2272": {
+  "abbr": "HPU",
+  "conference": "Big South Conference",
+  "location": "High Point",
+  "name": "High Point Panthers",
+  "short": "High Point"
+ },
+ "2275": {
+  "abbr": "HOF",
+  "conference": "Coastal Athletic Association",
+  "location": "Hofstra",
+  "name": "Hofstra Pride",
+  "short": "Hofstra"
+ },
+ "2277": {
+  "abbr": "HCU",
+  "conference": "Southland Conference",
+  "location": "Houston Christian",
+  "name": "Houston Christian Huskies",
+  "short": "Hou Christian"
+ },
+ "228": {
+  "abbr": "CLEM",
+  "conference": "Atlantic Coast Conference",
+  "location": "Clemson",
+  "name": "Clemson Tigers",
+  "short": "Clemson"
+ },
+ "2287": {
+  "abbr": "ILST",
+  "conference": "Missouri Valley Conference",
+  "location": "Illinois State",
+  "name": "Illinois State Redbirds",
+  "short": "Illinois St"
+ },
+ "2294": {
+  "abbr": "IOWA",
+  "conference": "Big Ten Conference",
+  "location": "Iowa",
+  "name": "Iowa Hawkeyes",
+  "short": "Iowa"
+ },
+ "2296": {
+  "abbr": "JKST",
+  "conference": "Southwestern Athletic Conference",
+  "location": "Jackson State",
+  "name": "Jackson State Tigers",
+  "short": "Jackson St"
+ },
+ "23": {
+  "abbr": "SJSU",
+  "conference": "Mountain West Conference",
+  "location": "San José State",
+  "name": "San José State Spartans",
+  "short": "San José St"
+ },
+ "2305": {
+  "abbr": "KU",
+  "conference": "Big 12 Conference",
+  "location": "Kansas",
+  "name": "Kansas Jayhawks",
+  "short": "Kansas"
+ },
+ "2306": {
+  "abbr": "KSU",
+  "conference": "Big 12 Conference",
+  "location": "Kansas State",
+  "name": "Kansas State Wildcats",
+  "short": "Kansas St"
+ },
+ "2309": {
+  "abbr": "KENT",
+  "conference": "Mid-American Conference",
+  "location": "Kent State",
+  "name": "Kent State Golden Flashes",
+  "short": "Kent State"
+ },
+ "231": {
+  "abbr": "FUR",
+  "conference": "Southern Conference",
+  "location": "Furman",
+  "name": "Furman Paladins",
+  "short": "Furman"
+ },
+ "232": {
+  "abbr": "COFC",
+  "conference": "Coastal Athletic Association",
+  "location": "Charleston",
+  "name": "Charleston Cougars",
+  "short": "Charleston"
+ },
+ "2320": {
+  "abbr": "LAM",
+  "conference": "Southland Conference",
+  "location": "Lamar",
+  "name": "Lamar Cardinals",
+  "short": "Lamar"
+ },
+ "2325": {
+  "abbr": "LAS",
+  "conference": "Atlantic 10 Conference",
+  "location": "La Salle",
+  "name": "La Salle Explorers",
+  "short": "La Salle"
+ },
+ "2329": {
+  "abbr": "LEH",
+  "conference": "Patriot League",
+  "location": "Lehigh",
+  "name": "Lehigh Mountain Hawks",
+  "short": "Lehigh"
+ },
+ "233": {
+  "abbr": "SDAK",
+  "conference": "Summit League",
+  "location": "South Dakota",
+  "name": "South Dakota Coyotes",
+  "short": "South Dakota"
+ },
+ "2330": {
+  "abbr": "LEM",
+  "conference": "Northeast Conference",
+  "location": "Le Moyne",
+  "name": "Le Moyne Dolphins",
+  "short": "Le Moyne"
+ },
+ "2335": {
+  "abbr": "LIB",
+  "conference": "Conference USA",
+  "location": "Liberty",
+  "name": "Liberty Flames",
+  "short": "Liberty"
+ },
+ "2344": {
+  "abbr": "LONG",
+  "conference": "Big South Conference",
+  "location": "Longwood",
+  "name": "Longwood Lancers",
+  "short": "Longwood"
+ },
+ "2348": {
+  "abbr": "LT",
+  "conference": "Sun Belt Conference",
+  "location": "Louisiana Tech",
+  "name": "Louisiana Tech Bulldogs",
+  "short": "Louisiana Tech"
+ },
+ "2349": {
+  "abbr": "UML",
+  "conference": "America East Conference",
+  "location": "UMass Lowell",
+  "name": "UMass Lowell River Hawks",
+  "short": "UMass Lowell"
+ },
+ "235": {
+  "abbr": "MEM",
+  "conference": "American Conference",
+  "location": "Memphis",
+  "name": "Memphis Tigers",
+  "short": "Memphis"
+ },
+ "2350": {
+  "abbr": "LUC",
+  "conference": "Atlantic 10 Conference",
+  "location": "Loyola Chicago",
+  "name": "Loyola Chicago Ramblers",
+  "short": "Loyola Chicago"
+ },
+ "2351": {
+  "abbr": "LMU",
+  "conference": "West Coast Conference",
+  "location": "Loyola Marymount",
+  "name": "Loyola Marymount Lions",
+  "short": "LMU"
+ },
+ "2352": {
+  "abbr": "L-MD",
+  "conference": "Patriot League",
+  "location": "Loyola Maryland",
+  "name": "Loyola Maryland Greyhounds",
+  "short": "Loyola MD"
+ },
+ "236": {
+  "abbr": "UTC",
+  "conference": "Southern Conference",
+  "location": "Chattanooga",
+  "name": "Chattanooga Mocs",
+  "short": "Chattanooga"
+ },
+ "2363": {
+  "abbr": "MAN",
+  "conference": "Metro Conference",
+  "location": "Manhattan",
+  "name": "Manhattan Jaspers",
+  "short": "Manhattan"
+ },
+ "2368": {
+  "abbr": "MRST",
+  "conference": "Metro Conference",
+  "location": "Marist",
+  "name": "Marist Red Foxes",
+  "short": "Marist"
+ },
+ "2377": {
+  "abbr": "MCN",
+  "conference": "Southland Conference",
+  "location": "McNeese",
+  "name": "McNeese Cowboys",
+  "short": "McNeese"
+ },
+ "2378": {
+  "abbr": "UMBC",
+  "conference": "America East Conference",
+  "location": "UMBC",
+  "name": "UMBC Retrievers",
+  "short": "UMBC"
+ },
+ "2379": {
+  "abbr": "UMES",
+  "conference": "Mid-Eastern Athletic Conference",
+  "location": "Maryland Eastern Shore",
+  "name": "Maryland Eastern Shore Hawks",
+  "short": "MD Eastern"
+ },
+ "238": {
+  "abbr": "VAN",
+  "conference": "Southeastern Conference",
+  "location": "Vanderbilt",
+  "name": "Vanderbilt Commodores",
+  "short": "Vanderbilt"
+ },
+ "2382": {
+  "abbr": "MER",
+  "conference": "Southern Conference",
+  "location": "Mercer",
+  "name": "Mercer Bears",
+  "short": "Mercer"
+ },
+ "2385": {
+  "abbr": "MERC",
+  "conference": "Northeast Conference",
+  "location": "Mercyhurst",
+  "name": "Mercyhurst Lakers",
+  "short": "Mercyhurst"
+ },
+ "239": {
+  "abbr": "BAY",
+  "conference": "Big 12 Conference",
+  "location": "Baylor",
+  "name": "Baylor Bears",
+  "short": "Baylor"
+ },
+ "2390": {
+  "abbr": "MIA",
+  "conference": "Atlantic Coast Conference",
+  "location": "Miami",
+  "name": "Miami Hurricanes",
+  "short": "Miami"
+ },
+ "2393": {
+  "abbr": "MTSU",
+  "conference": "Conference USA",
+  "location": "Middle Tennessee",
+  "name": "Middle Tennessee Blue Raiders",
+  "short": "MTSU"
+ },
+ "24": {
+  "abbr": "STAN",
+  "conference": "Atlantic Coast Conference",
+  "location": "Stanford",
+  "name": "Stanford Cardinal",
+  "short": "Stanford"
+ },
+ "2400": {
+  "abbr": "MVSU",
+  "conference": "Southwestern Athletic Conference",
+  "location": "Mississippi Valley State",
+  "name": "Mississippi Valley State Delta Devils",
+  "short": "Miss Valley St"
+ },
+ "2405": {
+  "abbr": "MONM",
+  "conference": "Coastal Athletic Association",
+  "location": "Monmouth",
+  "name": "Monmouth Hawks",
+  "short": "Monmouth"
+ },
+ "2413": {
+  "abbr": "MORE",
+  "conference": "Ohio Valley Conference",
+  "location": "Morehead State",
+  "name": "Morehead State Eagles",
+  "short": "Morehead St"
+ },
+ "2415": {
+  "abbr": "MORG",
+  "conference": "Mid-Eastern Athletic Conference",
+  "location": "Morgan State",
+  "name": "Morgan State Bears",
+  "short": "Morgan St"
+ },
+ "242": {
+  "abbr": "RICE",
+  "conference": "American Conference",
+  "location": "Rice",
+  "name": "Rice Owls",
+  "short": "Rice"
+ },
+ "2426": {
+  "abbr": "NAVY",
+  "conference": "Patriot League",
+  "location": "Navy",
+  "name": "Navy Midshipmen",
+  "short": "Navy"
+ },
+ "2427": {
+  "abbr": "UNCA",
+  "conference": "Big South Conference",
+  "location": "UNC Asheville",
+  "name": "UNC Asheville Bulldogs",
+  "short": "UNC Asheville"
+ },
+ "2428": {
+  "abbr": "NCCU",
+  "conference": "Mid-Eastern Athletic Conference",
+  "location": "North Carolina Central",
+  "name": "North Carolina Central Eagles",
+  "short": "NC Central"
+ },
+ "2429": {
+  "abbr": "CLT",
+  "conference": "American Conference",
+  "location": "Charlotte",
+  "name": "Charlotte 49ers",
+  "short": "Charlotte"
+ },
+ "2430": {
+  "abbr": "UNCG",
+  "conference": "Southern Conference",
+  "location": "UNC Greensboro",
+  "name": "UNC Greensboro Spartans",
+  "short": "UNC Greensboro"
+ },
+ "2433": {
+  "abbr": "ULM",
+  "conference": "Sun Belt Conference",
+  "location": "UL Monroe",
+  "name": "UL Monroe Warhawks",
+  "short": "UL Monroe"
+ },
+ "2437": {
+  "abbr": "OMA",
+  "conference": "Summit League",
+  "location": "Omaha",
+  "name": "Omaha Mavericks",
+  "short": "Omaha"
+ },
+ "2439": {
+  "abbr": "UNLV",
+  "conference": "Mountain West Conference",
+  "location": "UNLV",
+  "name": "UNLV Rebels",
+  "short": "UNLV"
+ },
+ "2440": {
+  "abbr": "NEV",
+  "conference": "Mountain West Conference",
+  "location": "Nevada",
+  "name": "Nevada Wolf Pack",
+  "short": "Nevada"
+ },
+ "2441": {
+  "abbr": "NHVN",
+  "conference": "Northeast Conference",
+  "location": "New Haven",
+  "name": "New Haven Chargers",
+  "short": "New Haven"
+ },
+ "2443": {
+  "abbr": "NOLA",
+  "conference": "Southland Conference",
+  "location": "LSU New Orleans",
+  "name": "LSU New Orleans Privateers",
+  "short": "LSU N Orleans"
+ },
+ "2447": {
+  "abbr": "NICH",
+  "conference": "Southland Conference",
+  "location": "Nicholls",
+  "name": "Nicholls Colonels",
+  "short": "Nicholls"
+ },
+ "2448": {
+  "abbr": "NCAT",
+  "conference": "Coastal Athletic Association",
+  "location": "North Carolina A&T",
+  "name": "North Carolina A&T Aggies",
+  "short": "NC A&T"
+ },
+ "2449": {
+  "abbr": "NDSU",
+  "conference": "Summit League",
+  "location": "North Dakota State",
+  "name": "North Dakota State Bison",
+  "short": "N Dakota St"
+ },
+ "245": {
+  "abbr": "TA&M",
+  "conference": "Southeastern Conference",
+  "location": "Texas A&M",
+  "name": "Texas A&M Aggies",
+  "short": "Texas A&M"
+ },
+ "2450": {
+  "abbr": "NORF",
+  "conference": "Mid-Eastern Athletic Conference",
+  "location": "Norfolk State",
+  "name": "Norfolk State Spartans",
+  "short": "Norfolk St"
+ },
+ "2453": {
+  "abbr": "UNA",
+  "conference": "United Athletic Conference",
+  "location": "North Alabama",
+  "name": "North Alabama Lions",
+  "short": "North Alabama"
+ },
+ "2454": {
+  "abbr": "UNF",
+  "conference": "Atlantic Sun Conference",
+  "location": "North Florida",
+  "name": "North Florida Ospreys",
+  "short": "North Florida"
+ },
+ "2458": {
+  "abbr": "UNCO",
+  "conference": "Big Sky Conference",
+  "location": "Northern Colorado",
+  "name": "Northern Colorado Bears",
+  "short": "N Colorado"
+ },
+ "2459": {
+  "abbr": "NIU",
+  "conference": "Horizon League",
+  "location": "Northern Illinois",
+  "name": "Northern Illinois Huskies",
+  "short": "N Illinois"
+ },
+ "2460": {
+  "abbr": "UNI",
+  "conference": "Missouri Valley Conference",
+  "location": "Northern Iowa",
+  "name": "Northern Iowa Panthers",
+  "short": "Northern Iowa"
+ },
+ "2463": {
+  "abbr": "CSUN",
+  "conference": "Big West Conference",
+  "location": "Cal State Northridge",
+  "name": "Cal State Northridge Matadors",
+  "short": "CSU Northridge"
+ },
+ "2464": {
+  "abbr": "NAU",
+  "conference": "Big Sky Conference",
+  "location": "Northern Arizona",
+  "name": "Northern Arizona Lumberjacks",
+  "short": "N Arizona"
+ },
+ "2466": {
+  "abbr": "NWST",
+  "conference": "Southland Conference",
+  "location": "Northwestern State",
+  "name": "Northwestern State Demons",
+  "short": "N'Western St"
+ },
+ "2473": {
+  "abbr": "OAK",
+  "conference": "Horizon League",
+  "location": "Oakland",
+  "name": "Oakland Golden Grizzlies",
+  "short": "Oakland"
+ },
+ "248": {
+  "abbr": "HOU",
+  "conference": "Big 12 Conference",
+  "location": "Houston",
+  "name": "Houston Cougars",
+  "short": "Houston"
+ },
+ "2483": {
+  "abbr": "ORE",
+  "conference": "Big Ten Conference",
+  "location": "Oregon",
+  "name": "Oregon Ducks",
+  "short": "Oregon"
+ },
+ "249": {
+  "abbr": "UNT",
+  "conference": "American Conference",
+  "location": "North Texas",
+  "name": "North Texas Mean Green",
+  "short": "North Texas"
+ },
+ "2492": {
+  "abbr": "PEPP",
+  "conference": "West Coast Conference",
+  "location": "Pepperdine",
+  "name": "Pepperdine Waves",
+  "short": "Pepperdine"
+ },
+ "25": {
+  "abbr": "CAL",
+  "conference": "Atlantic Coast Conference",
+  "location": "California",
+  "name": "California Golden Bears",
+  "short": "California"
+ },
+ "250": {
+  "abbr": "UTA",
+  "conference": "United Athletic Conference",
+  "location": "UT Arlington",
+  "name": "UT Arlington Mavericks",
+  "short": "UT Arlington"
+ },
+ "2501": {
+  "abbr": "PORT",
+  "conference": "West Coast Conference",
+  "location": "Portland",
+  "name": "Portland Pilots",
+  "short": "Portland"
+ },
+ "2502": {
+  "abbr": "PRST",
+  "conference": "Big Sky Conference",
+  "location": "Portland State",
+  "name": "Portland State Vikings",
+  "short": "Portland St"
+ },
+ "2504": {
+  "abbr": "PV",
+  "conference": "Southwestern Athletic Conference",
+  "location": "Prairie View A&M",
+  "name": "Prairie View A&M Panthers",
+  "short": "Prairie View"
+ },
+ "2506": {
+  "abbr": "PRES",
+  "conference": "Big South Conference",
+  "location": "Presbyterian",
+  "name": "Presbyterian Blue Hose",
+  "short": "Presbyterian"
+ },
+ "2507": {
+  "abbr": "PROV",
+  "conference": "Big East Conference",
+  "location": "Providence",
+  "name": "Providence Friars",
+  "short": "Providence"
+ },
+ "2509": {
+  "abbr": "PUR",
+  "conference": "Big Ten Conference",
+  "location": "Purdue",
+  "name": "Purdue Boilermakers",
+  "short": "Purdue"
+ },
+ "251": {
+  "abbr": "TEX",
+  "conference": "Southeastern Conference",
+  "location": "Texas",
+  "name": "Texas Longhorns",
+  "short": "Texas"
+ },
+ "2511": {
+  "abbr": "QUC",
+  "conference": "Atlantic Sun Conference",
+  "location": "Queens University",
+  "name": "Queens University Royals",
+  "short": "Queens"
+ },
+ "2514": {
+  "abbr": "QUIN",
+  "conference": "Metro Conference",
+  "location": "Quinnipiac",
+  "name": "Quinnipiac Bobcats",
+  "short": "Quinnipiac"
+ },
+ "2515": {
+  "abbr": "RAD",
+  "conference": "Big South Conference",
+  "location": "Radford",
+  "name": "Radford Highlanders",
+  "short": "Radford"
+ },
+ "252": {
+  "abbr": "BYU",
+  "conference": "Big 12 Conference",
+  "location": "BYU",
+  "name": "BYU Cougars",
+  "short": "BYU"
+ },
+ "2520": {
+  "abbr": "RID",
+  "conference": "Metro Conference",
+  "location": "Rider",
+  "name": "Rider Broncs",
+  "short": "Rider"
+ },
+ "2523": {
+  "abbr": "RMU",
+  "conference": "Horizon League",
+  "location": "Robert Morris",
+  "name": "Robert Morris Colonials",
+  "short": "Robert Morris"
+ },
+ "2529": {
+  "abbr": "SHU",
+  "conference": "Metro Conference",
+  "location": "Sacred Heart",
+  "name": "Sacred Heart Pioneers",
+  "short": "Sacred Heart"
+ },
+ "253": {
+  "abbr": "SUU",
+  "conference": "Big Sky Conference",
+  "location": "Southern Utah",
+  "name": "Southern Utah Thunderbirds",
+  "short": "Southern Utah"
+ },
+ "2534": {
+  "abbr": "SHSU",
+  "conference": "Conference USA",
+  "location": "Sam Houston",
+  "name": "Sam Houston Bearkats",
+  "short": "Sam Houston"
+ },
+ "2535": {
+  "abbr": "SAM",
+  "conference": "Southern Conference",
+  "location": "Samford",
+  "name": "Samford Bulldogs",
+  "short": "Samford"
+ },
+ "2539": {
+  "abbr": "SF",
+  "conference": "West Coast Conference",
+  "location": "San Francisco",
+  "name": "San Francisco Dons",
+  "short": "San Francisco"
+ },
+ "254": {
+  "abbr": "UTAH",
+  "conference": "Big 12 Conference",
+  "location": "Utah",
+  "name": "Utah Utes",
+  "short": "Utah"
+ },
+ "2540": {
+  "abbr": "UCSB",
+  "conference": "Big West Conference",
+  "location": "UC Santa Barbara",
+  "name": "UC Santa Barbara Gauchos",
+  "short": "Santa Barbara"
+ },
+ "2541": {
+  "abbr": "SCU",
+  "conference": "West Coast Conference",
+  "location": "Santa Clara",
+  "name": "Santa Clara Broncos",
+  "short": "Santa Clara"
+ },
+ "2545": {
+  "abbr": "SELA",
+  "conference": "Southland Conference",
+  "location": "SE Louisiana",
+  "name": "SE Louisiana Lions",
+  "short": "SE Louisiana"
+ },
+ "2546": {
+  "abbr": "SEMO",
+  "conference": "Ohio Valley Conference",
+  "location": "Southeast Missouri State",
+  "name": "Southeast Missouri State Redhawks",
+  "short": "SE Missouri"
+ },
+ "2547": {
+  "abbr": "SEA",
+  "conference": "West Coast Conference",
+  "location": "Seattle U",
+  "name": "Seattle U Redhawks",
+  "short": "Seattle U"
+ },
+ "2550": {
+  "abbr": "HALL",
+  "conference": "Big East Conference",
+  "location": "Seton Hall",
+  "name": "Seton Hall Pirates",
+  "short": "Seton Hall"
+ },
+ "256": {
+  "abbr": "JMU",
+  "conference": "Sun Belt Conference",
+  "location": "James Madison",
+  "name": "James Madison Dukes",
+  "short": "James Madison"
+ },
+ "2561": {
+  "abbr": "SIE",
+  "conference": "Metro Conference",
+  "location": "Siena",
+  "name": "Siena Saints",
+  "short": "Siena"
+ },
+ "2565": {
+  "abbr": "SIUE",
+  "conference": "Ohio Valley Conference",
+  "location": "SIU Edwardsville",
+  "name": "SIU Edwardsville Cougars",
+  "short": "SIUE"
+ },
+ "2567": {
+  "abbr": "SMU",
+  "conference": "Atlantic Coast Conference",
+  "location": "SMU",
+  "name": "SMU Mustangs",
+  "short": "SMU"
+ },
+ "2569": {
+  "abbr": "SCST",
+  "conference": "Mid-Eastern Athletic Conference",
+  "location": "South Carolina State",
+  "name": "South Carolina State Bulldogs",
+  "short": "SC State"
+ },
+ "257": {
+  "abbr": "RICH",
+  "conference": "Atlantic 10 Conference",
+  "location": "Richmond",
+  "name": "Richmond Spiders",
+  "short": "Richmond"
+ },
+ "2571": {
+  "abbr": "SDST",
+  "conference": "Summit League",
+  "location": "South Dakota State",
+  "name": "South Dakota State Jackrabbits",
+  "short": "S Dakota St"
+ },
+ "2572": {
+  "abbr": "USM",
+  "conference": "Sun Belt Conference",
+  "location": "Southern Miss",
+  "name": "Southern Miss Golden Eagles",
+  "short": "Southern Miss"
+ },
+ "2579": {
+  "abbr": "SC",
+  "conference": "Southeastern Conference",
+  "location": "South Carolina",
+  "name": "South Carolina Gamecocks",
+  "short": "South Carolina"
+ },
+ "258": {
+  "abbr": "UVA",
+  "conference": "Atlantic Coast Conference",
+  "location": "Virginia",
+  "name": "Virginia Cavaliers",
+  "short": "Virginia"
+ },
+ "2582": {
+  "abbr": "SOU",
+  "conference": "Southwestern Athletic Conference",
+  "location": "Southern",
+  "name": "Southern Jaguars",
+  "short": "Southern"
+ },
+ "259": {
+  "abbr": "VT",
+  "conference": "Atlantic Coast Conference",
+  "location": "Virginia Tech",
+  "name": "Virginia Tech Hokies",
+  "short": "Virginia Tech"
+ },
+ "2599": {
+  "abbr": "SJU",
+  "conference": "Big East Conference",
+  "location": "St. John's",
+  "name": "St. John's Red Storm",
+  "short": "St John's"
+ },
+ "26": {
+  "abbr": "UCLA",
+  "conference": "Big Ten Conference",
+  "location": "UCLA",
+  "name": "UCLA Bruins",
+  "short": "UCLA"
+ },
+ "2603": {
+  "abbr": "JOES",
+  "conference": "Atlantic 10 Conference",
+  "location": "Saint Joseph's",
+  "name": "Saint Joseph's Hawks",
+  "short": "Saint Joseph's"
+ },
+ "2608": {
+  "abbr": "SMC",
+  "conference": "West Coast Conference",
+  "location": "Saint Mary's",
+  "name": "Saint Mary's Gaels",
+  "short": "Saint Mary's"
+ },
+ "261": {
+  "abbr": "UVM",
+  "conference": "America East Conference",
+  "location": "Vermont",
+  "name": "Vermont Catamounts",
+  "short": "Vermont"
+ },
+ "2612": {
+  "abbr": "SPU",
+  "conference": "Metro Conference",
+  "location": "Saint Peter's",
+  "name": "Saint Peter's Peacocks",
+  "short": "Saint Peter's"
+ },
+ "2617": {
+  "abbr": "SFA",
+  "conference": "Southland Conference",
+  "location": "Stephen F. Austin",
+  "name": "Stephen F. Austin Lumberjacks",
+  "short": "SF Austin"
+ },
+ "2619": {
+  "abbr": "STBK",
+  "conference": "Coastal Athletic Association",
+  "location": "Stony Brook",
+  "name": "Stony Brook Seawolves",
+  "short": "Stony Brook"
+ },
+ "2623": {
+  "abbr": "MOST",
+  "conference": "Conference USA",
+  "location": "Missouri State",
+  "name": "Missouri State Bears",
+  "short": "Missouri St"
+ },
+ "2627": {
+  "abbr": "TAR",
+  "conference": "United Athletic Conference",
+  "location": "Tarleton State",
+  "name": "Tarleton State Texans",
+  "short": "Tarleton St"
+ },
+ "2628": {
+  "abbr": "TCU",
+  "conference": "Big 12 Conference",
+  "location": "TCU",
+  "name": "TCU Horned Frogs",
+  "short": "TCU"
+ },
+ "2630": {
+  "abbr": "UTM",
+  "conference": "Ohio Valley Conference",
+  "location": "UT Martin",
+  "name": "UT Martin Skyhawks",
+  "short": "UT Martin"
+ },
+ "2633": {
+  "abbr": "TENN",
+  "conference": "Southeastern Conference",
+  "location": "Tennessee",
+  "name": "Tennessee Volunteers",
+  "short": "Tennessee"
+ },
+ "2634": {
+  "abbr": "TNST",
+  "conference": "Ohio Valley Conference",
+  "location": "Tennessee State",
+  "name": "Tennessee State Tigers",
+  "short": "Tennessee St"
+ },
+ "2635": {
+  "abbr": "TNTC",
+  "conference": "Southern Conference",
+  "location": "Tennessee Tech",
+  "name": "Tennessee Tech Golden Eagles",
+  "short": "Tennessee Tech"
+ },
+ "2636": {
+  "abbr": "UTSA",
+  "conference": "American Conference",
+  "location": "UTSA",
+  "name": "UTSA Roadrunners",
+  "short": "UTSA"
+ },
+ "2638": {
+  "abbr": "UTEP",
+  "conference": "Mountain West Conference",
+  "location": "UTEP",
+  "name": "UTEP Miners",
+  "short": "UTEP"
+ },
+ "264": {
+  "abbr": "WASH",
+  "conference": "Big Ten Conference",
+  "location": "Washington",
+  "name": "Washington Huskies",
+  "short": "Washington"
+ },
+ "2640": {
+  "abbr": "TXSO",
+  "conference": "Southwestern Athletic Conference",
+  "location": "Texas Southern",
+  "name": "Texas Southern Tigers",
+  "short": "Texas Southern"
+ },
+ "2641": {
+  "abbr": "TTU",
+  "conference": "Big 12 Conference",
+  "location": "Texas Tech",
+  "name": "Texas Tech Red Raiders",
+  "short": "Texas Tech"
+ },
+ "2643": {
+  "abbr": "CIT",
+  "conference": "Southern Conference",
+  "location": "The Citadel",
+  "name": "The Citadel Bulldogs",
+  "short": "The Citadel"
+ },
+ "2649": {
+  "abbr": "TOL",
+  "conference": "Mid-American Conference",
+  "location": "Toledo",
+  "name": "Toledo Rockets",
+  "short": "Toledo"
+ },
+ "265": {
+  "abbr": "WSU",
+  "conference": "Pac-12 Conference",
+  "location": "Washington State",
+  "name": "Washington State Cougars",
+  "short": "Washington St"
+ },
+ "2653": {
+  "abbr": "TROY",
+  "conference": "Sun Belt Conference",
+  "location": "Troy",
+  "name": "Troy Trojans",
+  "short": "Troy"
+ },
+ "2655": {
+  "abbr": "TULN",
+  "conference": "American Conference",
+  "location": "Tulane",
+  "name": "Tulane Green Wave",
+  "short": "Tulane"
+ },
+ "2670": {
+  "abbr": "VCU",
+  "conference": "Atlantic 10 Conference",
+  "location": "VCU",
+  "name": "VCU Rams",
+  "short": "VCU"
+ },
+ "2674": {
+  "abbr": "VAL",
+  "conference": "Missouri Valley Conference",
+  "location": "Valparaiso",
+  "name": "Valparaiso Beacons",
+  "short": "Valparaiso"
+ },
+ "2678": {
+  "abbr": "VMI",
+  "conference": "Southern Conference",
+  "location": "VMI",
+  "name": "VMI Keydets",
+  "short": "VMI"
+ },
+ "2681": {
+  "abbr": "WAG",
+  "conference": "Northeast Conference",
+  "location": "Wagner",
+  "name": "Wagner Seahawks",
+  "short": "Wagner"
+ },
+ "269": {
+  "abbr": "MARQ",
+  "conference": "Big East Conference",
+  "location": "Marquette",
+  "name": "Marquette Golden Eagles",
+  "short": "Marquette"
+ },
+ "2692": {
+  "abbr": "WEB",
+  "conference": "Big Sky Conference",
+  "location": "Weber State",
+  "name": "Weber State Wildcats",
+  "short": "Weber St"
+ },
+ "2697": {
+  "abbr": "UWF",
+  "conference": "Atlantic Sun Conference",
+  "location": "West Florida",
+  "name": "West Florida Argonauts",
+  "short": "West Florida"
+ },
+ "2698": {
+  "abbr": "WGA",
+  "conference": "United Athletic Conference",
+  "location": "West Georgia",
+  "name": "West Georgia Wolves",
+  "short": "West Georgia"
+ },
+ "27": {
+  "abbr": "UCR",
+  "conference": "Big West Conference",
+  "location": "UC Riverside",
+  "name": "UC Riverside Highlanders",
+  "short": "UC Riverside"
+ },
+ "270": {
+  "abbr": "MILW",
+  "conference": "Horizon League",
+  "location": "Milwaukee",
+  "name": "Milwaukee Panthers",
+  "short": "Milwaukee"
+ },
+ "2710": {
+  "abbr": "WIU",
+  "conference": "Ohio Valley Conference",
+  "location": "Western Illinois",
+  "name": "Western Illinois Leathernecks",
+  "short": "W Illinois"
+ },
+ "2711": {
+  "abbr": "WMU",
+  "conference": "Mid-American Conference",
+  "location": "Western Michigan",
+  "name": "Western Michigan Broncos",
+  "short": "W Michigan"
+ },
+ "2717": {
+  "abbr": "WCU",
+  "conference": "Southern Conference",
+  "location": "Western Carolina",
+  "name": "Western Carolina Catamounts",
+  "short": "W Carolina"
+ },
+ "2724": {
+  "abbr": "WICH",
+  "conference": "American Conference",
+  "location": "Wichita State",
+  "name": "Wichita State Shockers",
+  "short": "Wichita St"
+ },
+ "2729": {
+  "abbr": "W&M",
+  "conference": "Coastal Athletic Association",
+  "location": "William & Mary",
+  "name": "William & Mary Tribe",
+  "short": "William & Mary"
+ },
+ "2737": {
+  "abbr": "WIN",
+  "conference": "Big South Conference",
+  "location": "Winthrop",
+  "name": "Winthrop Eagles",
+  "short": "Winthrop"
+ },
+ "2739": {
+  "abbr": "GB",
+  "conference": "Horizon League",
+  "location": "Green Bay",
+  "name": "Green Bay Phoenix",
+  "short": "Green Bay"
+ },
+ "2747": {
+  "abbr": "WOF",
+  "conference": "Southern Conference",
+  "location": "Wofford",
+  "name": "Wofford Terriers",
+  "short": "Wofford"
+ },
+ "275": {
+  "abbr": "WIS",
+  "conference": "Big Ten Conference",
+  "location": "Wisconsin",
+  "name": "Wisconsin Badgers",
+  "short": "Wisconsin"
+ },
+ "2750": {
+  "abbr": "WRST",
+  "conference": "Horizon League",
+  "location": "Wright State",
+  "name": "Wright State Raiders",
+  "short": "Wright St"
+ },
+ "2751": {
+  "abbr": "WYO",
+  "conference": "Mountain West Conference",
+  "location": "Wyoming",
+  "name": "Wyoming Cowboys",
+  "short": "Wyoming"
+ },
+ "2752": {
+  "abbr": "XAV",
+  "conference": "Big East Conference",
+  "location": "Xavier",
+  "name": "Xavier Musketeers",
+  "short": "Xavier"
+ },
+ "2754": {
+  "abbr": "YSU",
+  "conference": "Horizon League",
+  "location": "Youngstown State",
+  "name": "Youngstown State Penguins",
+  "short": "Youngstown St"
+ },
+ "2755": {
+  "abbr": "GRAM",
+  "conference": "Southwestern Athletic Conference",
+  "location": "Grambling",
+  "name": "Grambling Tigers",
+  "short": "Grambling"
+ },
+ "276": {
+  "abbr": "MRSH",
+  "conference": "Sun Belt Conference",
+  "location": "Marshall",
+  "name": "Marshall Thundering Herd",
+  "short": "Marshall"
+ },
+ "277": {
+  "abbr": "WVU",
+  "conference": "Big 12 Conference",
+  "location": "West Virginia",
+  "name": "West Virginia Mountaineers",
+  "short": "West Virginia"
+ },
+ "2771": {
+  "abbr": "MRMK",
+  "conference": "Metro Conference",
+  "location": "Merrimack",
+  "name": "Merrimack Warriors",
+  "short": "Merrimack"
+ },
+ "278": {
+  "abbr": "FRES",
+  "conference": "Pac-12 Conference",
+  "location": "Fresno State",
+  "name": "Fresno State Bulldogs",
+  "short": "Fresno St"
+ },
+ "279": {
+  "abbr": "PAC",
+  "conference": "West Coast Conference",
+  "location": "Pacific",
+  "name": "Pacific Tigers",
+  "short": "Pacific"
+ },
+ "28": {
+  "abbr": "UCSD",
+  "conference": "Big West Conference",
+  "location": "UC San Diego",
+  "name": "UC San Diego Tritons",
+  "short": "UC San Diego"
+ },
+ "2803": {
+  "abbr": "BRY",
+  "conference": "America East Conference",
+  "location": "Bryant",
+  "name": "Bryant Bulldogs",
+  "short": "Bryant"
+ },
+ "2815": {
+  "abbr": "LIN",
+  "conference": "Ohio Valley Conference",
+  "location": "Lindenwood",
+  "name": "Lindenwood Lions",
+  "short": "Lindenwood"
+ },
+ "282": {
+  "abbr": "INST",
+  "conference": "Missouri Valley Conference",
+  "location": "Indiana State",
+  "name": "Indiana State Sycamores",
+  "short": "Indiana St"
+ },
+ "2837": {
+  "abbr": "ETAM",
+  "conference": "Southland Conference",
+  "location": "East Texas A&M",
+  "name": "East Texas A&M Lions",
+  "short": "East Texas A&M"
+ },
+ "284": {
+  "abbr": "STO",
+  "conference": "Northeast Conference",
+  "location": "Stonehill",
+  "name": "Stonehill Skyhawks",
+  "short": "Stonehill"
+ },
+ "2856": {
+  "abbr": "CBU",
+  "conference": "Big West Conference",
+  "location": "California Baptist",
+  "name": "California Baptist Lancers",
+  "short": "CA Baptist"
+ },
+ "2870": {
+  "abbr": "PFW",
+  "conference": "Horizon League",
+  "location": "Purdue Fort Wayne",
+  "name": "Purdue Fort Wayne Mastodons",
+  "short": "Purdue FW"
+ },
+ "288": {
+  "abbr": "LIP",
+  "conference": "Atlantic Sun Conference",
+  "location": "Lipscomb",
+  "name": "Lipscomb Bisons",
+  "short": "Lipscomb"
+ },
+ "2885": {
+  "abbr": "NJIT",
+  "conference": "America East Conference",
+  "location": "NJIT",
+  "name": "NJIT Highlanders",
+  "short": "NJIT"
+ },
+ "290": {
+  "abbr": "GASO",
+  "conference": "Sun Belt Conference",
+  "location": "Georgia Southern",
+  "name": "Georgia Southern Eagles",
+  "short": "GA Southern"
+ },
+ "2900": {
+  "abbr": "STMN",
+  "conference": "Summit League",
+  "location": "St. Thomas",
+  "name": "St. Thomas Tommies",
+  "short": "St Thomas"
+ },
+ "2908": {
+  "abbr": "UPST",
+  "conference": "Big South Conference",
+  "location": "South Carolina Upstate",
+  "name": "South Carolina Upstate Spartans",
+  "short": "SC Upstate"
+ },
+ "2916": {
+  "abbr": "UIW",
+  "conference": "Southland Conference",
+  "location": "Incarnate Word",
+  "name": "Incarnate Word Cardinals",
+  "short": "Incarnate Word"
+ },
+ "292": {
+  "abbr": "RGV",
+  "conference": "Southland Conference",
+  "location": "UT Rio Grande Valley",
+  "name": "UT Rio Grande Valley Vaqueros",
+  "short": "UT Rio Grande"
+ },
+ "2934": {
+  "abbr": "CSUB",
+  "conference": "Big West Conference",
+  "location": "Cal State Bakersfield",
+  "name": "Cal State Bakersfield Roadrunners",
+  "short": "Bakersfield"
+ },
+ "294": {
+  "abbr": "JAX",
+  "conference": "Atlantic Sun Conference",
+  "location": "Jacksonville",
+  "name": "Jacksonville Dolphins",
+  "short": "Jacksonville"
+ },
+ "295": {
+  "abbr": "ODU",
+  "conference": "Sun Belt Conference",
+  "location": "Old Dominion",
+  "name": "Old Dominion Monarchs",
+  "short": "Old Dominion"
+ },
+ "299": {
+  "abbr": "LBSU",
+  "conference": "Big West Conference",
+  "location": "Long Beach State",
+  "name": "Long Beach State Beach",
+  "short": "Long Beach St"
+ },
+ "30": {
+  "abbr": "USC",
+  "conference": "Big Ten Conference",
+  "location": "USC",
+  "name": "USC Trojans",
+  "short": "USC"
+ },
+ "300": {
+  "abbr": "UCI",
+  "conference": "Big West Conference",
+  "location": "UC Irvine",
+  "name": "UC Irvine Anteaters",
+  "short": "UC Irvine"
+ },
+ "301": {
+  "abbr": "USD",
+  "conference": "West Coast Conference",
+  "location": "San Diego",
+  "name": "San Diego Toreros",
+  "short": "San Diego"
+ },
+ "302": {
+  "abbr": "UCD",
+  "conference": "Mountain West Conference",
+  "location": "UC Davis",
+  "name": "UC Davis Aggies",
+  "short": "UC Davis"
+ },
+ "304": {
+  "abbr": "IDST",
+  "conference": "Big Sky Conference",
+  "location": "Idaho State",
+  "name": "Idaho State Bengals",
+  "short": "Idaho St"
+ },
+ "305": {
+  "abbr": "DEP",
+  "conference": "Big East Conference",
+  "location": "DePaul",
+  "name": "DePaul Blue Demons",
+  "short": "DePaul"
+ },
+ "3084": {
+  "abbr": "UVU",
+  "conference": "Big West Conference",
+  "location": "Utah Valley",
+  "name": "Utah Valley Wolverines",
+  "short": "Utah Valley"
+ },
+ "309": {
+  "abbr": "UL",
+  "conference": "Sun Belt Conference",
+  "location": "Louisiana",
+  "name": "Louisiana Ragin' Cajuns",
+  "short": "Louisiana"
+ },
+ "3101": {
+  "abbr": "UTU",
+  "conference": "Big Sky Conference",
+  "location": "Utah Tech",
+  "name": "Utah Tech Trailblazers",
+  "short": "Utah Tech"
+ },
+ "311": {
+  "abbr": "ME",
+  "conference": "America East Conference",
+  "location": "Maine",
+  "name": "Maine Black Bears",
+  "short": "Maine"
+ },
+ "314": {
+  "abbr": "IONA",
+  "conference": "Metro Conference",
+  "location": "Iona",
+  "name": "Iona Gaels",
+  "short": "Iona"
+ },
+ "315": {
+  "abbr": "NIA",
+  "conference": "Metro Conference",
+  "location": "Niagara",
+  "name": "Niagara Purple Eagles",
+  "short": "Niagara"
+ },
+ "322": {
+  "abbr": "LAF",
+  "conference": "Patriot League",
+  "location": "Lafayette",
+  "name": "Lafayette Leopards",
+  "short": "Lafayette"
+ },
+ "324": {
+  "abbr": "CCU",
+  "conference": "Sun Belt Conference",
+  "location": "Coastal Carolina",
+  "name": "Coastal Carolina Chanticleers",
+  "short": "Coastal"
+ },
+ "325": {
+  "abbr": "CLE",
+  "conference": "Horizon League",
+  "location": "Cleveland State",
+  "name": "Cleveland State Vikings",
+  "short": "Cleveland St"
+ },
+ "326": {
+  "abbr": "TXST",
+  "conference": "Pac-12 Conference",
+  "location": "Texas State",
+  "name": "Texas State Bobcats",
+  "short": "Texas St"
+ },
+ "328": {
+  "abbr": "USU",
+  "conference": "Pac-12 Conference",
+  "location": "Utah State",
+  "name": "Utah State Aggies",
+  "short": "Utah State"
+ },
+ "331": {
+  "abbr": "EWU",
+  "conference": "Big Sky Conference",
+  "location": "Eastern Washington",
+  "name": "Eastern Washington Eagles",
+  "short": "E Washington"
+ },
+ "333": {
+  "abbr": "ALA",
+  "conference": "Southeastern Conference",
+  "location": "Alabama",
+  "name": "Alabama Crimson Tide",
+  "short": "Alabama"
+ },
+ "338": {
+  "abbr": "KENN",
+  "conference": "Conference USA",
+  "location": "Kennesaw State",
+  "name": "Kennesaw State Owls",
+  "short": "Kennesaw St"
+ },
+ "339": {
+  "abbr": "EVAN",
+  "conference": "Missouri Valley Conference",
+  "location": "Evansville",
+  "name": "Evansville Purple Aces",
+  "short": "Evansville"
+ },
+ "344": {
+  "abbr": "MSST",
+  "conference": "Southeastern Conference",
+  "location": "Mississippi State",
+  "name": "Mississippi State Bulldogs",
+  "short": "Mississippi St"
+ },
+ "349": {
+  "abbr": "ARMY",
+  "conference": "Patriot League",
+  "location": "Army",
+  "name": "Army Black Knights",
+  "short": "Army"
+ },
+ "350": {
+  "abbr": "UNCW",
+  "conference": "Coastal Athletic Association",
+  "location": "UNC Wilmington",
+  "name": "UNC Wilmington Seahawks",
+  "short": "UNC Wilmington"
+ },
+ "356": {
+  "abbr": "ILL",
+  "conference": "Big Ten Conference",
+  "location": "Illinois",
+  "name": "Illinois Fighting Illini",
+  "short": "Illinois"
+ },
+ "357": {
+  "abbr": "AMCC",
+  "conference": "Southland Conference",
+  "location": "Texas A&M-Corpus Christi",
+  "name": "Texas A&M-Corpus Christi Islanders",
+  "short": "Texas A&M-CC"
+ },
+ "36": {
+  "abbr": "CSU",
+  "conference": "Pac-12 Conference",
+  "location": "Colorado State",
+  "name": "Colorado State Rams",
+  "short": "Colorado St"
+ },
+ "38": {
+  "abbr": "COLO",
+  "conference": "Big 12 Conference",
+  "location": "Colorado",
+  "name": "Colorado Buffaloes",
+  "short": "Colorado"
+ },
+ "399": {
+  "abbr": "UALB",
+  "conference": "America East Conference",
+  "location": "UAlbany",
+  "name": "UAlbany Great Danes",
+  "short": "UAlbany"
+ },
+ "41": {
+  "abbr": "CONN",
+  "conference": "Big East Conference",
+  "location": "UConn",
+  "name": "UConn Huskies",
+  "short": "UConn"
+ },
+ "43": {
+  "abbr": "YALE",
+  "conference": "Ivy League",
+  "location": "Yale",
+  "name": "Yale Bulldogs",
+  "short": "Yale"
+ },
+ "44": {
+  "abbr": "AMER",
+  "conference": "Patriot League",
+  "location": "American University",
+  "name": "American University Eagles",
+  "short": "American"
+ },
+ "45": {
+  "abbr": "GW",
+  "conference": "Atlantic 10 Conference",
+  "location": "George Washington",
+  "name": "George Washington Revolutionaries",
+  "short": "G Washington"
+ },
+ "46": {
+  "abbr": "GTWN",
+  "conference": "Big East Conference",
+  "location": "Georgetown",
+  "name": "Georgetown Hoyas",
+  "short": "Georgetown"
+ },
+ "47": {
+  "abbr": "HOW",
+  "conference": "Mid-Eastern Athletic Conference",
+  "location": "Howard",
+  "name": "Howard Bison",
+  "short": "Howard"
+ },
+ "48": {
+  "abbr": "DEL",
+  "conference": "Conference USA",
+  "location": "Delaware",
+  "name": "Delaware Blue Hens",
+  "short": "Delaware"
+ },
+ "5": {
+  "abbr": "UAB",
+  "conference": "American Conference",
+  "location": "UAB",
+  "name": "UAB Blazers",
+  "short": "UAB"
+ },
+ "50": {
+  "abbr": "FAMU",
+  "conference": "Southwestern Athletic Conference",
+  "location": "Florida A&M",
+  "name": "Florida A&M Rattlers",
+  "short": "Florida A&M"
+ },
+ "52": {
+  "abbr": "FSU",
+  "conference": "Atlantic Coast Conference",
+  "location": "Florida State",
+  "name": "Florida State Seminoles",
+  "short": "Florida St"
+ },
+ "526": {
+  "abbr": "FGCU",
+  "conference": "Atlantic Sun Conference",
+  "location": "Florida Gulf Coast",
+  "name": "Florida Gulf Coast Eagles",
+  "short": "FGCU"
+ },
+ "55": {
+  "abbr": "JXST",
+  "conference": "Conference USA",
+  "location": "Jacksonville State",
+  "name": "Jacksonville State Gamecocks",
+  "short": "Jax State"
+ },
+ "56": {
+  "abbr": "STET",
+  "conference": "Atlantic Sun Conference",
+  "location": "Stetson",
+  "name": "Stetson Hatters",
+  "short": "Stetson"
+ },
+ "57": {
+  "abbr": "FLA",
+  "conference": "Southeastern Conference",
+  "location": "Florida",
+  "name": "Florida Gators",
+  "short": "Florida"
+ },
+ "58": {
+  "abbr": "USF",
+  "conference": "American Conference",
+  "location": "South Florida",
+  "name": "South Florida Bulls",
+  "short": "South Florida"
+ },
+ "59": {
+  "abbr": "GT",
+  "conference": "Atlantic Coast Conference",
+  "location": "Georgia Tech",
+  "name": "Georgia Tech Yellow Jackets",
+  "short": "Georgia Tech"
+ },
+ "6": {
+  "abbr": "USA",
+  "conference": "Sun Belt Conference",
+  "location": "South Alabama",
+  "name": "South Alabama Jaguars",
+  "short": "South Alabama"
+ },
+ "61": {
+  "abbr": "UGA",
+  "conference": "Southeastern Conference",
+  "location": "Georgia",
+  "name": "Georgia Bulldogs",
+  "short": "Georgia"
+ },
+ "62": {
+  "abbr": "HAW",
+  "conference": "Mountain West Conference",
+  "location": "Hawai'i",
+  "name": "Hawai'i Rainbow Warriors",
+  "short": "Hawai'i"
+ },
+ "66": {
+  "abbr": "ISU",
+  "conference": "Big 12 Conference",
+  "location": "Iowa State",
+  "name": "Iowa State Cyclones",
+  "short": "Iowa State"
+ },
+ "68": {
+  "abbr": "BOIS",
+  "conference": "Pac-12 Conference",
+  "location": "Boise State",
+  "name": "Boise State Broncos",
+  "short": "Boise St"
+ },
+ "70": {
+  "abbr": "IDHO",
+  "conference": "Big Sky Conference",
+  "location": "Idaho",
+  "name": "Idaho Vandals",
+  "short": "Idaho"
+ },
+ "71": {
+  "abbr": "BRAD",
+  "conference": "Missouri Valley Conference",
+  "location": "Bradley",
+  "name": "Bradley Braves",
+  "short": "Bradley"
+ },
+ "77": {
+  "abbr": "NU",
+  "conference": "Big Ten Conference",
+  "location": "Northwestern",
+  "name": "Northwestern Wildcats",
+  "short": "Northwestern"
+ },
+ "79": {
+  "abbr": "SIU",
+  "conference": "Missouri Valley Conference",
+  "location": "Southern Illinois",
+  "name": "Southern Illinois Salukis",
+  "short": "S Illinois"
+ },
+ "8": {
+  "abbr": "ARK",
+  "conference": "Southeastern Conference",
+  "location": "Arkansas",
+  "name": "Arkansas Razorbacks",
+  "short": "Arkansas"
+ },
+ "82": {
+  "abbr": "UIC",
+  "conference": "Missouri Valley Conference",
+  "location": "UIC",
+  "name": "UIC Flames",
+  "short": "UIC"
+ },
+ "84": {
+  "abbr": "IU",
+  "conference": "Big Ten Conference",
+  "location": "Indiana",
+  "name": "Indiana Hoosiers",
+  "short": "Indiana"
+ },
+ "85": {
+  "abbr": "IUIN",
+  "conference": "Horizon League",
+  "location": "IU Indianapolis",
+  "name": "IU Indianapolis Jaguars",
+  "short": "IU Indy"
+ },
+ "87": {
+  "abbr": "ND",
+  "conference": "Atlantic Coast Conference",
+  "location": "Notre Dame",
+  "name": "Notre Dame Fighting Irish",
+  "short": "Notre Dame"
+ },
+ "88": {
+  "abbr": "USI",
+  "conference": "Ohio Valley Conference",
+  "location": "Southern Indiana",
+  "name": "Southern Indiana Screaming Eagles",
+  "short": "S Indiana"
+ },
+ "9": {
+  "abbr": "ASU",
+  "conference": "Big 12 Conference",
+  "location": "Arizona State",
+  "name": "Arizona State Sun Devils",
+  "short": "Arizona St"
+ },
+ "91": {
+  "abbr": "BELL",
+  "conference": "Atlantic Sun Conference",
+  "location": "Bellarmine",
+  "name": "Bellarmine Knights",
+  "short": "Bellarmine"
+ },
+ "93": {
+  "abbr": "MUR",
+  "conference": "Missouri Valley Conference",
+  "location": "Murray State",
+  "name": "Murray State Racers",
+  "short": "Murray St"
+ },
+ "94": {
+  "abbr": "NKU",
+  "conference": "Horizon League",
+  "location": "Northern Kentucky",
+  "name": "Northern Kentucky Norse",
+  "short": "N Kentucky"
+ },
+ "96": {
+  "abbr": "UK",
+  "conference": "Southeastern Conference",
+  "location": "Kentucky",
+  "name": "Kentucky Wildcats",
+  "short": "Kentucky"
+ },
+ "97": {
+  "abbr": "LOU",
+  "conference": "Atlantic Coast Conference",
+  "location": "Louisville",
+  "name": "Louisville Cardinals",
+  "short": "Louisville"
+ },
+ "98": {
+  "abbr": "WKU",
+  "conference": "Conference USA",
+  "location": "Western Kentucky",
+  "name": "Western Kentucky Hilltoppers",
+  "short": "Western KY"
+ },
+ "99": {
+  "abbr": "LSU",
+  "conference": "Southeastern Conference",
+  "location": "LSU",
+  "name": "LSU Tigers",
+  "short": "LSU"
+ }
+}

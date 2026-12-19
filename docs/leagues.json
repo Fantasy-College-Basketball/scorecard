@@ -1,0 +1,489 @@
+{
+ "generated_at": "2026-12-19 01:30 PM ET",
+ "leagues": [
+  {
+   "buy_in": "$20",
+   "id": "main",
+   "name": "Fantasy College Basketball",
+   "players": [
+    {
+     "name": "Austin",
+     "slots": {
+      "ACC": [
+       [
+        "97",
+        null,
+        null
+       ]
+      ],
+      "At-Large 1": [
+       [
+        "26",
+        null,
+        null
+       ]
+      ],
+      "At-Large 2": [
+       [
+        "99",
+        null,
+        null
+       ]
+      ],
+      "Big 10": [
+       [
+        "356",
+        null,
+        null
+       ]
+      ],
+      "Big 12": [
+       [
+        "252",
+        null,
+        null
+       ]
+      ],
+      "Big East": [
+       [
+        "269",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 1": [
+       [
+        "2724",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 2": [
+       [
+        "350",
+        null,
+        null
+       ]
+      ],
+      "SEC": [
+       [
+        "142",
+        null,
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "name": "Brandon",
+     "slots": {
+      "ACC": [
+       [
+        "2390",
+        null,
+        null
+       ]
+      ],
+      "At-Large 1": [
+       [
+        "261",
+        null,
+        null
+       ]
+      ],
+      "At-Large 2": [
+       [
+        "219",
+        null,
+        null
+       ]
+      ],
+      "Big 10": [
+       [
+        "84",
+        null,
+        null
+       ]
+      ],
+      "Big 12": [
+       [
+        "2132",
+        null,
+        null
+       ]
+      ],
+      "Big East": [
+       [
+        "2599",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 1": [
+       [
+        "2272",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 2": [
+       [
+        "147",
+        null,
+        null
+       ]
+      ],
+      "SEC": [
+       [
+        "245",
+        null,
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "name": "Derek",
+     "slots": {
+      "ACC": [
+       [
+        "228",
+        null,
+        null
+       ]
+      ],
+      "At-Large 1": [
+       [
+        "328",
+        null,
+        null
+       ]
+      ],
+      "At-Large 2": [
+       [
+        "167",
+        null,
+        null
+       ]
+      ],
+      "Big 10": [
+       [
+        "30",
+        null,
+        null
+       ]
+      ],
+      "Big 12": [
+       [
+        "2641",
+        null,
+        null
+       ]
+      ],
+      "Big East": [
+       [
+        "41",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 1": [
+       [
+        "2250",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 2": [
+       [
+        "2377",
+        null,
+        null
+       ]
+      ],
+      "SEC": [
+       [
+        "96",
+        null,
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "name": "Zach",
+     "slots": {
+      "ACC": [
+       [
+        "152",
+        null,
+        null
+       ]
+      ],
+      "At-Large 1": [
+       [
+        "248",
+        null,
+        null
+       ]
+      ],
+      "At-Large 2": [
+       [
+        "2",
+        null,
+        null
+       ]
+      ],
+      "Big 10": [
+       [
+        "2509",
+        null,
+        null
+       ]
+      ],
+      "Big 12": [
+       [
+        "12",
+        null,
+        null
+       ]
+      ],
+      "Big East": [
+       [
+        "222",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 1": [
+       [
+        "2634",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 2": [
+       [
+        "2065",
+        null,
+        null
+       ]
+      ],
+      "SEC": [
+       [
+        "333",
+        null,
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "name": "Jared",
+     "slots": {
+      "ACC": [
+       [
+        "153",
+        null,
+        null
+       ]
+      ],
+      "At-Large 1": [
+       [
+        "251",
+        null,
+        null
+       ]
+      ],
+      "At-Large 2": [
+       [
+        "2335",
+        null,
+        null
+       ]
+      ],
+      "Big 10": [
+       [
+        "158",
+        null,
+        null
+       ]
+      ],
+      "Big 12": [
+       [
+        "66",
+        null,
+        null
+       ]
+      ],
+      "Big East": [
+       [
+        "156",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 1": [
+       [
+        "2608",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 2": [
+       [
+        "300",
+        null,
+        null
+       ]
+      ],
+      "SEC": [
+       [
+        "57",
+        null,
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "name": "Weston",
+     "slots": {
+      "ACC": [
+       [
+        "150",
+        null,
+        null
+       ]
+      ],
+      "At-Large 1": [
+       [
+        "193",
+        null,
+        null
+       ]
+      ],
+      "At-Large 2": [
+       [
+        "93",
+        null,
+        null
+       ]
+      ],
+      "Big 10": [
+       [
+        "130",
+        null,
+        null
+       ]
+      ],
+      "Big 12": [
+       [
+        "2305",
+        null,
+        null
+       ]
+      ],
+      "Big East": [
+       [
+        "2507",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 1": [
+       [
+        "2253",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 2": [
+       [
+        "2670",
+        null,
+        null
+       ]
+      ],
+      "SEC": [
+       [
+        "238",
+        null,
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "name": "Michael",
+     "slots": {
+      "ACC": [
+       [
+        "258",
+        null,
+        null
+       ]
+      ],
+      "At-Large 1": [
+       [
+        "2633",
+        null,
+        null
+       ]
+      ],
+      "At-Large 2": [
+       [
+        "47",
+        null,
+        null
+       ]
+      ],
+      "Big 10": [
+       [
+        "127",
+        null,
+        null
+       ]
+      ],
+      "Big 12": [
+       [
+        "2628",
+        null,
+        null
+       ]
+      ],
+      "Big East": [
+       [
+        "2752",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 1": [
+       [
+        "139",
+        null,
+        null
+       ]
+      ],
+      "Mid-Major 2": [
+       [
+        "2541",
+        null,
+        null
+       ]
+      ],
+      "SEC": [
+       [
+        "8",
+        null,
+        null
+       ]
+      ]
+     }
+    }
+   ],
+   "type": "continuous"
+  }
+ ]
+}
