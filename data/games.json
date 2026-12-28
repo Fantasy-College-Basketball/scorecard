@@ -33058,5 +33058,77 @@
   "id": "401929173",
   "season_type": 2,
   "winner": "167"
+ },
+ {
+  "away": "2880",
+  "away_score": 62,
+  "conf": false,
+  "date": "2026-12-27",
+  "headline": "",
+  "home": "139",
+  "home_score": 104,
+  "id": "401911260",
+  "season_type": 2,
+  "winner": "139"
+ },
+ {
+  "away": "14632",
+  "away_score": 33,
+  "conf": false,
+  "date": "2026-12-27",
+  "headline": "",
+  "home": "2244",
+  "home_score": 93,
+  "id": "401920083",
+  "season_type": 2,
+  "winner": "2244"
+ },
+ {
+  "away": "128438",
+  "away_score": 77,
+  "conf": false,
+  "date": "2026-12-27",
+  "headline": "",
+  "home": "2184",
+  "home_score": 100,
+  "id": "401925784",
+  "season_type": 2,
+  "winner": "2184"
+ },
+ {
+  "away": "3158",
+  "away_score": 70,
+  "conf": false,
+  "date": "2026-12-27",
+  "headline": "",
+  "home": "2534",
+  "home_score": 94,
+  "id": "401928799",
+  "season_type": 2,
+  "winner": "2534"
+ },
+ {
+  "away": "2879",
+  "away_score": 46,
+  "conf": false,
+  "date": "2026-12-28",
+  "headline": "",
+  "home": "161",
+  "home_score": 89,
+  "id": "401919767",
+  "season_type": 2,
+  "winner": "161"
+ },
+ {
+  "away": "429",
+  "away_score": 48,
+  "conf": false,
+  "date": "2026-12-28",
+  "headline": "",
+  "home": "2182",
+  "home_score": 121,
+  "id": "401926823",
+  "season_type": 2,
+  "winner": "2182"
  }
 ]
